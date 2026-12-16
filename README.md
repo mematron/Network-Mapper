@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="Network-Mapper icon">
+
 # Network Mapper
 ### Visual LAN Scanner
 
